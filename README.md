@@ -1,4 +1,4 @@
-<img src="banner.png" alt="PROXED SERVICE — FREEDOM, TELEGRAM PROXY, CLEAN TV, STUDIO" width="100%">
+<img src="banner.png" alt="PROXED SERVICE — FREEDOM, TELEGRAM PROXY, CLEAN TV, STUDIO, ZAPRET2MAC" width="100%">
 
 Делаем интернет и технику удобнее: свободное общение, быстрый Telegram, телевизор без рекламы.
 
