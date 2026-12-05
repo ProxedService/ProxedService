@@ -5,7 +5,7 @@
 ### ⛊ PROXED FREEDOM
 Интернет без границ. Мессенджеры, видео и любимые сайты работают как надо — дома, на работе и в поездках. Подключение за минуту на телефоне, компьютере и ТВ.
 
-Бот: [@proxed_vpn_bot](https://t.me/proxed_vpn_bot) · Сайт: [web.hotcloud.space](https://web.hotcloud.space) · Канал: [@proxedvpn](https://t.me/proxedvpn)
+Бот: [@proxed_vpn_bot](https://t.me/proxed_vpn_bot) · Сайт: [web.hotcloud.space](https://web.hotcloud.space) · Telegram-канал: [@proxedvpn](https://t.me/proxedvpn)
 
 ### 🪼 TELEGRAM PROXY
 Telegram снова открывается и работает быстро: переписка, фото, каналы и файлы. Включается одним нажатием, ничего не нужно настраивать. Подключиться и оплатить можно и на сайте — по email, без Telegram.
@@ -18,9 +18,9 @@ Telegram снова открывается и работает быстро: п�
 Сайт: [cleantv.hotcloud.space](https://cleantv.hotcloud.space)
 
 ### 🎬 PROXED STUDIO
-YouTube-канал «просто о важном»: деньги, здоровье, путешествия, технологии и полезные привычки. Коротко, понятно и без воды.
+Канал «просто о важном» на YouTube и в Telegram: деньги, здоровье, путешествия, технологии и полезные привычки. Коротко, понятно и без воды.
 
-Канал: [youtube.com/@proxedstudio](https://www.youtube.com/@proxedstudio)
+YouTube: [@proxedstudio](https://www.youtube.com/@proxedstudio) · Telegram-канал: [@studi_96](https://t.me/studi_96)
 
 ---
 
