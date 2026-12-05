@@ -25,7 +25,7 @@ YouTube: [@proxedstudio](https://www.youtube.com/@proxedstudio) · Telegram-ка
 ---
 
 ### Бесплатно и с открытым кодом
-Программы для Mac — берите и пользуйтесь. Если пригодилась, поставьте ⭐ — так её найдут другие.
+Программы для Mac на русском и английском — берите и пользуйтесь. Если пригодилась, поставьте ⭐ — так её найдут другие.
 
 - [**Zapret2Mac**](https://github.com/ProxedService/zapret2-mac) — YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
 - [**GamePing**](https://github.com/ProxedService/gameping-mac) — ровный пинг в онлайн-играх (Tanks Blitz и другие): убирает скачки, которые даёт AirDrop.
