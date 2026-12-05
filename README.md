@@ -1,4 +1,4 @@
-<img src="banner.png" alt="PROXED SERVICE — FREEDOM, TELEGRAM PROXY, CLEAN TV, STUDIO, ZAPRET2MAC" width="100%">
+<img src="banner.png" alt="PROXED SERVICE — FREEDOM, TELEGRAM PROXY, CLEAN TV, STUDIO, ZAPRET2MAC, GAMEPING" width="100%">
 
 Делаем интернет и технику удобнее: свободное общение, быстрый Telegram, телевизор без рекламы.
 
@@ -12,7 +12,7 @@ Telegram снова открывается и работает быстро: п�
 
 Бот: [@proxed_service_bot](https://t.me/proxed_service_bot) · Сайт: [tgpanel.hotcloud.space](https://tgpanel.hotcloud.space)
 
-### 📺 PROXED CLEAN TV
+### 🖥 PROXED CLEAN TV
 Убирает рекламу с телевизора Android TV и Google TV. Программа для Windows и Mac сама всё настроит примерно за 15 минут — без сложных команд. Всё можно вернуть как было.
 
 Сайт: [cleantv.hotcloud.space](https://cleantv.hotcloud.space)
@@ -25,4 +25,7 @@ YouTube: [@proxedstudio](https://www.youtube.com/@proxedstudio) · Telegram-ка
 ---
 
 ### Бесплатно и с открытым кодом
-- [zapret2-mac](https://github.com/ProxedService/zapret2-mac) — приложение для Mac, с которым YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
+Программы для Mac — берите и пользуйтесь. Если пригодилась, поставьте ⭐ — так её найдут другие.
+
+- [**Zapret2Mac**](https://github.com/ProxedService/zapret2-mac) — YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
+- [**GamePing**](https://github.com/ProxedService/gameping-mac) — ровный пинг в онлайн-играх (Tanks Blitz и другие): убирает скачки, которые даёт AirDrop.

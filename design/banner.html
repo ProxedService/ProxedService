@@ -2,24 +2,32 @@
 @font-face{font-family:Ald;src:url(a/Aldrich-Regular.ttf)}
 @font-face{font-family:Mont;src:url(a/Montserrat.ttf);font-weight:100 900}
 *{margin:0;box-sizing:border-box}
-body{width:1440px;height:300px;overflow:hidden;font-family:Mont;color:#fff;
-background:radial-gradient(ellipse 60% 120% at 12% 30%,#16324a 0%,transparent 60%),radial-gradient(ellipse 50% 100% at 95% 100%,#1b2350 0%,transparent 60%),#091219;
-display:flex;align-items:center;padding:0 52px;gap:24px}
-.brand{display:flex;align-items:center;gap:20px;flex:0 0 auto}
-.brand img{width:118px;height:118px;filter:drop-shadow(0 8px 24px rgba(60,120,255,.35))}
-h1{font-family:Ald;font-weight:400;font-size:42px;letter-spacing:2px;line-height:1}
-.sub{margin-top:12px;font-size:16px;font-weight:500;color:#a9bdd6}
-.grid{margin-left:auto;display:flex;gap:18px}
-.s{width:136px;white-space:nowrap;text-align:center}
-.s img{width:84px;height:84px;border-radius:20px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
-.n{margin-top:12px;font-family:Ald;font-size:14px;letter-spacing:.5px}
-.d{margin-top:4px;font-size:12px;font-weight:500;color:#9fb3cc}
+body{width:1440px;height:440px;overflow:hidden;font-family:Mont;color:#fff;
+background:radial-gradient(ellipse 50% 110% at 12% 40%,#16324a 0%,transparent 60%),radial-gradient(ellipse 45% 90% at 96% 100%,#1b2350 0%,transparent 60%),#091219;
+display:flex;align-items:center;padding:0 64px;gap:40px}
+.brand{display:flex;align-items:center;gap:22px;flex:0 0 auto}
+.brand img{width:130px;height:130px;filter:drop-shadow(0 8px 24px rgba(60,120,255,.35))}
+h1{font-family:Ald;font-weight:400;font-size:46px;letter-spacing:2px;line-height:1}
+.sub{margin-top:14px;font-size:17px;font-weight:500;color:#a9bdd6;line-height:1.4}
+.rows{margin-left:auto;display:flex;flex-direction:column;gap:26px}
+.row{display:flex;align-items:center;gap:22px}
+.lbl{width:118px;font-family:Mont;font-weight:700;font-size:12px;letter-spacing:2px;color:#7f97b4;text-align:right;line-height:1.4;margin-bottom:46px}
+.s{width:150px;text-align:center;white-space:nowrap}
+.s img{width:80px;height:80px;border-radius:19px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.n{margin-top:10px;font-family:Ald;font-size:14px;letter-spacing:.5px}
+.d{margin-top:3px;font-size:12.5px;font-weight:500;color:#9fb3cc}
+.sep{height:1px;background:linear-gradient(90deg,transparent,#2a3e57 20%,#2a3e57 80%,transparent);margin-left:140px}
+.z{transform:scale(1.22);box-shadow:none!important}
 </style></head><body>
 <div class="brand"><img src="a/shield.png"><div><h1>PROXED SERVICE</h1><div class="sub">Сервисы для свободного общения<br>и удобной техники</div></div></div>
-<div class="grid">
+<div class="rows">
+<div class="row"><div class="lbl">СЕРВИСЫ</div>
 <div class="s"><img src="a/freedom.png"><div class="n">FREEDOM</div><div class="d">Интернет без границ</div></div>
 <div class="s"><img src="a/tg.png"><div class="n">TG PROXY</div><div class="d">Быстрый Telegram</div></div>
-<div class="s"><img src="a/tv.png"><div class="n">CLEAN TV</div><div class="d">ТВ без рекламы</div></div>
+<div class="s"><img src="a/tv.png"><div class="n">CLEAN TV</div><div class="d">ТВ без рекламы</div></div></div>
+<div class="sep"></div>
+<div class="row"><div class="lbl">БЕСПЛАТНО</div>
 <div class="s"><img src="a/studio.png"><div class="n">STUDIO</div><div class="d">Просто о важном</div></div>
-<div class="s"><img src="a/zapret-s.png" style="transform:scale(1.22);border-radius:22px;box-shadow:none"><div class="n">ZAPRET2MAC</div><div class="d">YouTube и Discord</div></div>
+<div class="s"><img class="z" src="a/zapret-s.png"><div class="n">ZAPRET2MAC</div><div class="d">YouTube и Discord</div></div>
+<div class="s"><img class="z" src="a/gameping-s.png" style="transform:scale(1.16)"><div class="n">GAMEPING</div><div class="d">Ровный пинг в играх</div></div></div>
 </div></body></html>
