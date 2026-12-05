@@ -1,28 +1,28 @@
 # PROXED SERVICE
 
-Команда, которая делает простые сервисы для связи, приватности и домашнего ТВ.
+Делаем интернет и технику удобнее: свободное общение, быстрый Telegram, телевизор без рекламы.
 
 ### ⛊ PROXED FREEDOM
-Защищённое подключение на телефоне, компьютере и ТВ. Личный кабинет, поддержка 24/7.
+Интернет без границ. Мессенджеры, видео и любимые сайты работают как надо — дома, на работе и в поездках. Подключение за минуту на телефоне, компьютере и ТВ.
 
 Бот: [@proxed_vpn_bot](https://t.me/proxed_vpn_bot) · Сайт: [web.hotcloud.space](https://web.hotcloud.space) · Канал: [@proxedvpn](https://t.me/proxedvpn)
 
 ### 🪼 TELEGRAM PROXY
-Прокси для Telegram: одно нажатие — и Telegram подключён. Вход на сайте по email, без Telegram.
+Telegram снова летает: сообщения, фото, видео и звонки без задержек. Включается одним нажатием, ничего не нужно настраивать. Оплатить можно на сайте — даже если Telegram сейчас не открывается.
 
 Бот: [@proxed_service_bot](https://t.me/proxed_service_bot) · Сайт: [tgpanel.hotcloud.space](https://tgpanel.hotcloud.space)
 
 ### 📺 PROXED CLEAN TV
-Каталог телеканалов и приложения для телевизора.
+Убирает рекламу с телевизора Android TV и Google TV. Программа для Windows и Mac сама всё настроит примерно за 15 минут — без сложных команд. Всё можно вернуть как было.
 
 Сайт: [cleantv.hotcloud.space](https://cleantv.hotcloud.space)
 
 ### 🎬 PROXED STUDIO
-Ролики и инструкции на YouTube.
+YouTube-канал «просто о важном»: деньги, здоровье, путешествия, технологии и полезные привычки. Коротко, понятно и без воды.
 
 Канал: [youtube.com/@proxedstudio](https://www.youtube.com/@proxedstudio)
 
 ---
 
-### Открытые проекты
-- [zapret2-mac](https://github.com/ProxedK/zapret2-mac) — zapret2 для macOS, приложение в строке меню
+### Бесплатно и с открытым кодом
+- [zapret2-mac](https://github.com/ProxedK/zapret2-mac) — приложение для Mac, с которым YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
