@@ -8,7 +8,7 @@
 Бот: [@proxed_vpn_bot](https://t.me/proxed_vpn_bot) · Сайт: [web.hotcloud.space](https://web.hotcloud.space) · Канал: [@proxedvpn](https://t.me/proxedvpn)
 
 ### 🪼 TELEGRAM PROXY
-Telegram снова летает: сообщения, фото, видео и звонки без задержек. Включается одним нажатием, ничего не нужно настраивать. Оплатить можно на сайте — даже если Telegram сейчас не открывается.
+Telegram снова открывается и работает быстро: переписка, фото, каналы и файлы. Включается одним нажатием, ничего не нужно настраивать. Подключиться и оплатить можно и на сайте — по email, без Telegram.
 
 Бот: [@proxed_service_bot](https://t.me/proxed_service_bot) · Сайт: [tgpanel.hotcloud.space](https://tgpanel.hotcloud.space)
 
@@ -25,4 +25,4 @@ YouTube-канал «просто о важном»: деньги, здоров�
 ---
 
 ### Бесплатно и с открытым кодом
-- [zapret2-mac](https://github.com/ProxedK/zapret2-mac) — приложение для Mac, с которым YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
+- [zapret2-mac](https://github.com/ProxedService/zapret2-mac) — приложение для Mac, с которым YouTube и Discord снова работают нормально. Значок в строке меню: включил — и пользуешься, без настроек.
