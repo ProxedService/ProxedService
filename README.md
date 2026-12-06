@@ -13,7 +13,7 @@ Telegram снова открывается и работает быстро: п�
 Бот: [@proxed_service_bot](https://t.me/proxed_service_bot) · Сайт: [tgpanel.hotcloud.space](https://tgpanel.hotcloud.space)
 
 ### 🖥 PROXED CLEAN TV
-Убирает рекламу с телевизора Android TV и Google TV. Программа для Windows и Mac сама всё настроит примерно за 15 минут — без сложных команд. Всё можно вернуть как было.
+Убирает рекламу с телевизора Android TV и Google TV. Программа для Windows, Mac или телефона Android сама всё настроит примерно за 15 минут — без сложных команд. Всё можно вернуть как было.
 
 Сайт: [cleantv.hotcloud.space](https://cleantv.hotcloud.space)
 
