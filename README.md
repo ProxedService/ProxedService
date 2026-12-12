@@ -20,7 +20,7 @@ Telegram снова открывается и работает быстро: п�
 ### 🎬 PROXED STUDIO
 Канал «просто о важном» на YouTube и в Telegram: деньги, здоровье, путешествия, технологии и полезные привычки. Коротко, понятно и без воды.
 
-YouTube: [@proxedstudio](https://www.youtube.com/@proxedstudio) · Telegram-канал: [@studi_96](https://t.me/studi_96)
+YouTube: [@proxedstudio](https://www.youtube.com/@proxedstudio) · Telegram-канал: [@studi_96](https://t.me/studi_96) · Дзен: [dzen.ru/studi_96](https://dzen.ru/studi_96)
 
 ---
 
