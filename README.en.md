@@ -17,7 +17,7 @@ Bot: [@proxed_service_bot](https://t.me/proxed_service_bot) · Website: [tgpanel
 ### 🖥 PROXED CLEAN TV
 Removes ads from Android TV and Google TV. An app for Windows, Mac or an Android phone sets everything up in about 15 minutes — no complex commands. You can undo everything.
 
-Website: [cleantv.hotcloud.space](https://cleantv.hotcloud.space)
+Website: [cleantv.hotcloud.space](https://cleantv.hotcloud.space/?s=github)
 
 ### 🎬 PROXED STUDIO
 A "simply about what matters" channel on YouTube and Telegram: money, health, travel, technology and useful habits. Short, clear, no fluff.
